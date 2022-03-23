@@ -1,9 +1,9 @@
 # Monday 3.21
-- pick team lead, scrum master, determine where standup will be documented
+- Pick team name, team lead, scrum master, determine where standup will be documented, create a team GitHub.
 
 ***
 # Tuesday 3.22
-- create a test project as a team. practice assigning issues in projects
+- Create a test project as a team and practice assigning issues in projects.
 - Answers to questions Jared posted in cohort-general chat in discord (need to confirm correctness)
     * hr - block element
     * div - block element
