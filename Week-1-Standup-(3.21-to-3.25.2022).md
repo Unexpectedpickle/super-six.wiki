@@ -1,4 +1,4 @@
-# Monday 3.21.2022
+# Monday 3.21
 - pick team lead, scrum master, determine where standup will be documented
 
 ***
