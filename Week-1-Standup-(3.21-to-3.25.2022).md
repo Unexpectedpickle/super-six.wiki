@@ -2,7 +2,7 @@
 - pick team lead, scrum master, determine where standup will be documented
 
 ***
-# Tuesday 3.22.2022
+# Tuesday 3.22
 - create a test project as a team. practice assigning issues in projects
 - Answers to questions Jared posted in cohort-general chat in discord (need to confirm correctness)
     * hr - block element
@@ -15,12 +15,12 @@
     * h2 - block element
 
 ***
-# Wednesday 3.23.2022
+# Wednesday 3.23
 -
 
 ***
-# Thursday 3.24.2022
+# Thursday 3.24
 -
 
 ***
-# Friday 3.25.2022
+# Friday 3.25
