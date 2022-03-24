@@ -24,7 +24,7 @@
 ### Tasks & issues
 - Dennis completed up to challenge 1
 - Kyle completed up to challenge 3, needs to do the JS part
-- Daven completed up to 2
+- Daven completed up to challenge 3
 - Grant completed up to challenge 2, got stuck on adding an img
 - Anna completed up to challenge 1
 
