@@ -7,6 +7,8 @@
 ***
 # Wednesday 3.23
 - Create a test project as a team and practice assigning issues in projects.
+
+### Daily Question
 - Answers to questions Jared posted in cohort-general chat in discord (need to confirm correctness)
     * hr - block element
     * div - block element
@@ -19,7 +21,23 @@
 
 ***
 # Thursday 3.24
--
+### Tasks & issues
+- Dennis completed up to challenge 1
+- Kyle completed up to challenge 3, needs to do the JS part
+- Daven completed up to 2
+- Grant completed up to challenge 2, got stuck on adding an img
+- Anna completed up to challenge 1
+
+### Daily Question
+Determine if the following are JavaScript browser events or not
+- change: no
+- ready: no
+- click: yes
+- hover: yes
+- load: yes
+- focus: no
+- blur: no
+- break: no
 
 ***
 # Friday 3.25
