@@ -30,14 +30,14 @@
 
 ### Daily Question
 Determine if the following are JavaScript browser events or not
-- change: no
+- change: no (yes)
 - ready: no
 - click: yes
-- hover: yes
+- hover: yes (no)
 - load: yes
-- focus: no
-- blur: no
-- break: no
+- focus: no (yes)
+- blur: no (yes)
+- break: no 
 
 ***
 # Friday 3.25
