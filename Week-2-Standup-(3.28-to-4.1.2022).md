@@ -1,4 +1,10 @@
 # Monday 3.28
+### Daily Standup
+* Kyle - all trailheads completed, working on challenge 6, issues getting event listener set up
+* Daven - got HTML & CSS for P0, need to add JS functionality. Issues with event listener
+* Grant - starting challenge 4 from previous week, catching up on recordings.
+* Dennis - HMTL & CSS, most of JS for P0. Setting up API call and rendering results to screen. Plan on finishing trailhead.
+* Anna - Most of JS trailhead completed, starting on P0 today.
 
 ***
 # Tuesday 3.29
