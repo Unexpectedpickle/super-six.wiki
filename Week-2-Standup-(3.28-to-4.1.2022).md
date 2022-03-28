@@ -8,7 +8,7 @@
 * everyone should have backlog items for their tasks
 
 ### Velocity (1-10, 10 being hardest)
-* 
+* challenge 1 - 3
 
 ***
 # Monday 3.28
