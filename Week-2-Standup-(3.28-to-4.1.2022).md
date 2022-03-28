@@ -9,7 +9,6 @@
 
 ### Velocity (1-10, 10 being hardest)
 * challenge 1 - 3
-* Grant: (challenge 1: 6), (challenge 2: 5), ...
 
 
 ***
