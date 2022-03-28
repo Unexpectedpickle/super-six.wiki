@@ -10,14 +10,14 @@
 ### Velocity (1-10, 10 being hardest)
 |   | Dennis | Kyle  |  Daven | Anna  | Grant |
 |---|---|---|---|---|---|
-| Challenge 1 |   |   |   |1| 10  |
-|  Challenge 2 |   |   |   | 3  | 9  |
-|  Challenge 3 |   |   |   | 5  |  8 |
-| Challenge 4 |   |   |   |   |
-|  Challenge 5 |   |   |   |   |   |
-|  Challenge 6 |   |   |   |   |   |
-|  Total Velocity |   |   |   | 9  |   |
-|  Average Velocity |   |   |   | 1.5  | 9  |
+| Challenge 1 |   |  3 |   |1| 10  |
+|  Challenge 2 |   |  2 |   | 3  | 9  |
+|  Challenge 3 |   |  2 |   | 5  |  8 |
+| Challenge 4 |   |  4 |   |   |
+|  Challenge 5 |   |  4 |   |   |   |
+|  Challenge 6 |   |  7 |   |   |   |
+|  Total Velocity |   | 22  |   | 9  |   |
+|  Average Velocity |   | 4  |   | 1.5  | 9  |
 
 ***
 # Monday 3.28
