@@ -16,7 +16,7 @@
 | Challenge 4 |   |  4 |   |   |
 |  Challenge 5 |   |  4 |   |   |   |
 |  Challenge 6 |   |  7 |   |   |   |
-|  Total Velocity |   | 22  |   | 9  |   |
+|  Total Velocity |   | 22  |   | 9  | 27  |
 |  Average Velocity |   | 4  |   | 1.5  | 9  |
 
 ***
