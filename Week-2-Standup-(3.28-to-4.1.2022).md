@@ -10,9 +10,9 @@
 ### Velocity (1-10, 10 being hardest)
 |   | Dennis | Kyle  |  Daven | Anna  | Grant |
 |---|---|---|---|---|---|
-| Challenge 1 |   |   |   |   |
-|  Challenge 2 |   |   |   |   |   |
-|  Challenge 3 |   |   |   |   |   |
+| Challenge 1 |   |   |   |   | 10  |
+|  Challenge 2 |   |   |   |   | 9  |
+|  Challenge 3 |   |   |   |   |  8 |
 | Challenge 4 |   |   |   |   |
 |  Challenge 5 |   |   |   |   |   |
 |  Challenge 6 |   |   |   |   |   |
