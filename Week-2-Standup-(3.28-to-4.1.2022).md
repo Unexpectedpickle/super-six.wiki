@@ -8,8 +8,15 @@
 * everyone should have backlog items for their tasks
 
 ### Velocity (1-10, 10 being hardest)
-* challenge 1 - 3
-
+|   | Dennis | Kyle  |  Daven | Anna  | Grant |
+|---|---|---|---|---|---|
+| Challenge 1 |   |   |   |   |
+|  Challenge 2 |   |   |   |   |   |
+|  Challenge 3 |   |   |   |   |   |
+| Challenge 4 |   |   |   |   |
+|  Challenge 5 |   |   |   |   |   |
+|  Challenge 6 |   |   |   |   |   |
+|  Total Velocity |   |   |   |   |   |
 
 ***
 # Monday 3.28
