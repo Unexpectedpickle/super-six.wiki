@@ -17,7 +17,7 @@
 |  Challenge 5 |   |   |   |   |   |
 |  Challenge 6 |   |   |   |   |   |
 |  Total Velocity |   |   |   |   |   |
-|  Average Velocity |   |   |   |   |   |
+|  Average Velocity |   |   |   |   | 9  |
 
 ***
 # Monday 3.28
