@@ -1,3 +1,16 @@
+# Retrospective
+### What went well
+* good job of setting up group repo & Kanban board
+* getting progress on challenges & trailheads (helpful for further explanation)
+
+### Improvements 
+* fill out Kanban boards
+* everyone should have backlog items for their tasks
+
+### Velocity (1-10, 10 being hardest)
+* 
+
+***
 # Monday 3.28
 ### Daily Standup
 * Kyle - all trailheads completed, working on challenge 6, issues getting event listener set up
