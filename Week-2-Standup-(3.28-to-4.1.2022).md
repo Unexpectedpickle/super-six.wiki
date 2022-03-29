@@ -30,6 +30,12 @@
 
 ***
 # Tuesday 3.29
+### Daily Standup
+* Grant - completed HTML & CSS for P0, images and links, inline blocks. Plan on completing CSS & JS
+* Kyle - completed his wireframe, rough outline of HTML. Begin CSS & JS
+* Daven - worked on CSS, JS. Added event listeners and still need to incorporate API
+* Dennis - completed P0, complete trailhead for JS. Plan on working on presentation
+* Anna - completed HTML & CSS, API call test on Google Chrome. Plan on working for the JS.
 
 ***
 # Wednesday 3.30
