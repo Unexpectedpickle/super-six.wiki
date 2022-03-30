@@ -39,6 +39,12 @@
 
 ***
 # Wednesday 3.30
+### Daily Standup
+* Dennis - polishing up project, plan on doing challenges, no issues yet.
+* Grant - able to get P0 done, no working JS, completed all HTML & CSS. working on working with JS.
+* Kyle - finished P0, forgot the try-catch statement. plan on working on challenges.
+* Daven - worked on P0, couldn't get the API to work. plan on working on challenges.
+* Anna - finished P0, end-point was not as expected so had to find another API. Plan on doing assigned Trailheads.
 
 ***
 # Thursday 3.31
