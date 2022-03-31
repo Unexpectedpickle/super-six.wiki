@@ -48,6 +48,13 @@
 
 ***
 # Thursday 3.31
+### Daily Standup
+* Kyle - finished trailheads, and challenges, no issues
+* Grant - modeling challenges done, trouble with elite challenges, working on completing trailheads & first set of challenges.
+* Dennis - focusing on completing trailheads, no problems. plan on more trailheads + Challenges.
+* Daven - completed first set of salesforces challenges, ran issues trying to change price books. plan on working on second set of challenges + trailheads.
+* Anna - worked on trailheads, plan on starting challenges.
 
 ***
 # Friday 4.1
+### Daily Standup
