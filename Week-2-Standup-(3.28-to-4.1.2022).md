@@ -58,3 +58,8 @@
 ***
 # Friday 4.1
 ### Daily Standup
+* Anna - completed 2/3 trailheads, completed first set of challenges. plan on finishing last trailhead & go through all challenges.
+* Daven - completed second set of challenges, completed first few of security challenges. plan on working on trailheads & start P1
+* Kyle - completed all security challenges. plan on start P1 and study for quizzes
+* Grant - got stuck on challenge 4 on security challenges, completed ERD for P1. plan on catching up on materials.
+* Dennis - finish all trailheads, started working on sales & services challenge. plan on working on all challenges.
