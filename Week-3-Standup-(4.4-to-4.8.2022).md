@@ -1,4 +1,13 @@
 # Retrospective
+|   | Dennis | Kyle  |  Daven | Anna  | Grant | Team
+|---|---|---|---|---|---|---|
+| Trailhead: get started with sales cloud |   |   |   |  |   |   |
+|  Trailhead: cloud basics |  |   |   |   |   |   |
+|  Trailhead: service cloud basics |  |   |   |   |   |   |
+| Challenge: sales and service cloud |   |   |   |   |   |   |
+|  Challenge: data modeling |   |   |   |   |   |   |
+|  Challenge: security |   |   |   |   |   |   |
+|  Total Velocity |  |   |   |   |   | 
 
 # Monday 4.4
 
