@@ -1,14 +1,14 @@
 # Retrospective
 |   | Dennis | Kyle  |  Daven | Anna  | Grant | Team
 |---|---|---|---|---|---|---|
-| Trailhead: get started with sales cloud |  3 |  3 |  1 | 1 |   |   |
-|  Trailhead: cloud basics | 4 |  3 |2   |  1 |   |   |
-|  Trailhead: service cloud basics | 3 | 3  |  1 |  1 |   |   |
-| Challenge: sales and service cloud | 8  | 15  |7   |  8 |   |   |
-|  Challenge: data modeling |  11 | 15  |  6 |8|   |   |
-|  Challenge: security | 13 |  15 |9   | 7  |   |   |
-|  Project 1: ERD | 6 | 5  | 2  | 7  |   |   |
-|  Total Velocity | 48 | 56  | 37  | 33  |   | 
+| Trailhead: get started with sales cloud |  3 |  3 |  1 | 1 | 2  | 10  |
+|  Trailhead: cloud basics | 4 |  3 |2   |  1 | 2  | 12  |
+|  Trailhead: service cloud basics | 3 | 3  |  1 |  1 | 2  | 10  |
+| Challenge: sales and service cloud | 8  | 15  |7   |  8 |   | 38  |
+|  Challenge: data modeling |  11 | 15  |  6 |8| 6  | 46  |
+|  Challenge: security | 13 |  15 |9   | 7  | 6  | 50  |
+|  Project 1: ERD | 6 | 5  | 2  | 7  | 3  | 23  |
+|  Total Velocity | 48 | 56  | 37  | 33  | 18  | 
 * Grant
  > * Finished trails
  > * Started Sales Cloud for p1
