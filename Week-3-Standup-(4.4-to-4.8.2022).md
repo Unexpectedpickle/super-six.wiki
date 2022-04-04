@@ -7,6 +7,7 @@
 | Challenge: sales and service cloud |   |   |   |   |   |   |
 |  Challenge: data modeling |   |   |   |   |   |   |
 |  Challenge: security |   |   |   |   |   |   |
+|  Project 1: ERD |   |   |   |   |   |   |
 |  Total Velocity |  |   |   |   |   | 
 
 # Monday 4.4
