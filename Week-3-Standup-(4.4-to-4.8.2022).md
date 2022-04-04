@@ -8,7 +8,7 @@
 |  Challenge: data modeling |  11 | 15  |  6 |8| 6  | 46  |
 |  Challenge: security | 13 |  15 |9   | 7  | 6  | 50  |
 |  Project 1: ERD | 6 | 5  | 2  | 7  | 3  | 23  |
-|  Total Velocity | 48 | 56  | 37  | 33  | 18  | 
+|  Total Velocity | 48 | 56  | 37  | 33  | 18  | 207 |
 * Grant
  > * Finished trails
  > * Started Sales Cloud for p1
