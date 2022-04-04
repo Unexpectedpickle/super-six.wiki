@@ -10,20 +10,20 @@
 |  Project 1: ERD |   |   |   |   |   |   |
 |  Total Velocity |  |   |   |   |   | 
 * Grant
-* > Finished trails
-* > Started Sales Cloud for p1
+ > Finished trails
+ > Started Sales Cloud for p1
 * Dennis: 16 (trailheads and challenges)
-* > Trailheads, challenges
-* > will focus on p1
+ > Trailheads, challenges
+ > will focus on p1
 * Anna: 
-* > Started ERD, did challenges
-* > Plans to get to Sales Cloud
+ > Started ERD, did challenges
+ > Plans to get to Sales Cloud
 * Kyle: 54 (each trailhead, each challenge)
-* > Finished trailheads, ERD
-* > Plans to get to the Sales Cloud for p1 
+ > Finished trailheads, ERD
+ > Plans to get to the Sales Cloud for p1 
 * Daven: 18 (challenges as a whole, trails individually, ERD, and API)
-* > Finished challenges, trails, and ERD
-* > Plans to start on Sales Cloud
+ > Finished challenges, trails, and ERD
+ > Plans to start on Sales Cloud
 ***
 
 # Monday 4.4
