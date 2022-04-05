@@ -9,10 +9,18 @@
 |  Challenge: security | 13 |  15 |9   | 7  | 6  | 50  |
 |  Project 1: ERD | 6 | 5  | 2  | 7  | 3  | 23  |
 |  Total Velocity | 48 | 56  | 37  | 33  | 18  | 207 |
+
+* what went well
+  * time management for trailheads and challenges went well
+
+* improvements to make
+  * make a study group every wednesday and friday since we aren't doing well on quizzes
+
+# Monday 4.4
 * Grant
  > * Finished trails
  > * Started Sales Cloud for p1
-* Dennis: 16 (trailheads and challenges)
+* Dennis
  > * Trailheads, challenges
  > * will focus on p1
 * Anna: 
@@ -25,9 +33,6 @@
  > * Finished challenges, trails, and ERD
  > * Plans to start on Sales Cloud
 ***
-
-# Monday 4.4
-
 # Tuesday 4.5
 
 # Wednesday 4.6
