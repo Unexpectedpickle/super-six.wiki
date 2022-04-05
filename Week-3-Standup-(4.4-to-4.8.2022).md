@@ -34,7 +34,21 @@
  > * Plans to start on Sales Cloud
 ***
 # Tuesday 4.5
-
+* Kyle
+> * Got to security in p1
+> * Plans to get through security and challenges today
+* Dennis
+> * Finished the ERD
+> * Continuing with p1
+* Daven
+> * Worked on Sales Cloud yesterday
+> * Plans to get through Service Cloud and data modeling
+* Anna
+> * Worked on Sales Cloud and challenges
+> * Plans on getting to the service cloud for p1
+* Grant
+> * Worked on finishing the ERD
+> * Plans to get through the security section of p1
 # Wednesday 4.6
 
 # Thursday 4.7
