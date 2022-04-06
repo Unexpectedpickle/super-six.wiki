@@ -50,7 +50,24 @@
 > * Worked on finishing the ERD
 > * Plans to get through the security section of p1
 # Wednesday 4.6
-
+* Daven
+> * Finished Service Cloud
+> * Plans to finish data model and security for p1, also work on flow challenges
+* Anna
+> * Got through some Service Cloud and flow challenges
+> * Plans to finish Service Cloud for p1 and flow challenges
+* Kyle
+> * Plans to finish security on p1 and flow challenges
+* Dennis
+> * Finished Sales Cloud
+> * Plans to finish flow challenges today
+* Grant
+> * Started flow challenges
+> * Plan to finish flow challenges and get through security portion of p1
+***
+* Debug Log
+>* Categories: Database, Apex Code, Workflow, Validation, Callouts, Apex profiling, Visualforce, System, Wave, NBA
+>* Level: None, Error, Warn, Info, Debug, Fine, Finer, Finest
 # Thursday 4.7
 
 # Friday 4.8
