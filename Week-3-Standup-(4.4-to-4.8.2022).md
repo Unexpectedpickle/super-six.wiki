@@ -69,5 +69,20 @@
 >* Categories: Database, Apex Code, Workflow, Validation, Callouts, Apex profiling, Visualforce, System, Wave, NBA
 >* Level: None, Error, Warn, Info, Debug, Fine, Finer, Finest
 # Thursday 4.7
+* Anna
+>* Worked on practice test
+>* Plans to finish Service Cloud in p1
+* Dennis
+>* Worked on p1 Service Cloud
+>* Plans to work on flow challenges
+* Daven
+>* Finished the data model
+>* Plans to finish security and work on flow challenges
+* Kyle
+>* Plans to finish security on p1
+>* Plans to work on flow challenges
+* Grant
+>* Worked on flow challenges 
+>* Plans to get through security portion of p1
 
 # Friday 4.8
