@@ -86,3 +86,16 @@
 >* Plans to get through security portion of p1
 
 # Friday 4.8
+* Anna
+>* Worked on some of the flow challenges, reviewed notes
+>* Plans to work on the project over the weekend
+* Kyle
+>* Plans to get security done and work through challenges. Plans to finish project.
+* Dennis
+>* Worked on flow challenges
+>* Plans to work on flow challenges/ p1
+* Daven
+>* Worked on security and UI customization
+>* Plans to finish the project this weekend
+* Grant
+>* Plans to finish p1 over the weekend
