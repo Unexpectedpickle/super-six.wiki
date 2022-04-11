@@ -1,16 +1,16 @@
 ### Retrospective
 |   | Dennis | Kyle  |  Daven | Anna  | Grant | Team
 |---|---|---|---|---|---|---|
-| Challenge: data quality and management |   |   |   |  |   |   |
-| Challenge: UI customization  |  |   |   |   |   |   |
-|  Challenge: flows |  |   |   |   |   |   |
-| Project 1: Sales cloud  |  |   |   |   |   |   |
-| Project 1: Service cloud  |   |   |   ||   |   |
-| Project 1: Security |  |   |   |   |   |   |
-| Project 1: UI Interface |  |   |   |   |   |   |
-| Project 1: Process Automation |  |   |   |   |   |   |
-| Project 1: Reports & Dashboards |  |   |   |   |   |   |
-|  Total Velocity |  |   |   |   |   |  |
+| Challenge: data quality and management | 4  |   |   |  |   |   |
+| Challenge: UI customization  | not started |   |   |   |   |   |
+|  Challenge: flows | 6 (incomplete) |   |   |   |   |   |
+| Project 1: Sales cloud  | 6 |   |   |   |   |   |
+| Project 1: Service cloud  | 6 |   |   ||   |   |
+| Project 1: Security | 8 |   |   |   |   |   |
+| Project 1: UI Interface | 6 |   |   |   |   |   |
+| Project 1: Process Automation | 5 |   |   |   |   |   |
+| Project 1: Reports & Dashboards | 3 |   |   |   |   |   |
+|  Total Velocity | 46 |   |   |   |   |  |
 
 ### Monday 4.11
 ### Tuesday 4.12
