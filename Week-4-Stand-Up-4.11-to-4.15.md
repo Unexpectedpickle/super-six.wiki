@@ -8,7 +8,7 @@
 | Project 1: Service cloud  |   |   |   ||   |   |
 | Project 1: Security |  |   |   |   |   |   |
 | Project 1: UI Interface |  |   |   |   |   |   |
-| Project 1: Prtocess Automation |  |   |   |   |   |   |
+| Project 1: Process Automation |  |   |   |   |   |   |
 | Project 1: Reports & Dashboards |  |   |   |   |   |   |
 |  Total Velocity |  |   |   |   |   |  |
 
