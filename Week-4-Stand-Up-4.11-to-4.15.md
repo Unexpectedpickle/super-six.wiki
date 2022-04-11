@@ -6,7 +6,7 @@
 |  Challenge: flows | 6 (incomplete) | 10  |   |   |   |   |
 | Project 1: Sales cloud  | 6 |  5 |   |   |   |   |
 | Project 1: Service cloud  | 6 | 7  |   ||   |   |
-| Project 1: Security | 8 |   |  5 |   |   |   |
+| Project 1: Security | 8 | 5  |   |   |   |   |
 | Project 1: UI Interface | 6 |   |   |   |   |   |
 | Project 1: Process Automation | 5 | 5  |   |   |   |   |
 | Project 1: Reports & Dashboards | 3 |   |   |   |   |   |
