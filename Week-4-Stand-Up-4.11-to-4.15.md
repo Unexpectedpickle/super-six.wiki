@@ -1,4 +1,5 @@
-### Retrospective
+### Monday 4.11
+## Retrospective
 |   | Dennis | Kyle  |  Daven | Anna  | Grant | Team
 |---|---|---|---|---|---|---|
 | Challenge: data quality and management | 4  | 12  |not started   | not started |   |   |
@@ -27,8 +28,21 @@
 >* Worked on project
 >* Plans to finish project and add peripheral requirements
 
-### Monday 4.11
 ### Tuesday 4.12
+*Anna
+>* Worked on peripherals on project
+>* Plans to do power point and work on practice exams. Needs to figure out price book.
+*Dennis
+>* Worked on study material
+>* Plans to study, work on practice exams
+*Grant
+>* Worked on p1, studied for the exam
+>* Finish the project, study for the exam
+*Kyle
+>*
+*Daven
+>* Worked on p1, problems with flows, studied
+>* Plans to finish p1, study for exam
 ### Wednesday 4.13
 ### Thursday 4.14
 ### Friday 4.15
