@@ -44,6 +44,20 @@
 >* Worked on p1, problems with flows, studied
 >* Plans to finish p1, study for exam
 ### Wednesday 4.13
+*Dennis
+>* 
+*Anna
+>* Finishing power point. Having issues with before and after save flows
+>* Plans to study for exam and quizzes
+*Daven
+>* Worked on p1
+>* Polish up p1
+*Kyle
+>* Worked on p1
+>* Plans to study for exam and quizzes
+*Grant
+>* Worked on p1
+>* Plan to add what I can to improve p1
 ### Thursday 4.14
 ### Friday 4.15
 
