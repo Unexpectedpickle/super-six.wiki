@@ -45,7 +45,8 @@
 >* Plans to finish p1, study for exam
 ### Wednesday 4.13
 *Dennis
->* 
+>* Studied for exam
+>* Plans to continue studying for exam
 *Anna
 >* Finishing power point. Having issues with before and after save flows
 >* Plans to study for exam and quizzes
