@@ -60,5 +60,15 @@
 >* Worked on p1
 >* Plan to add what I can to improve p1
 ### Thursday 4.14
+*Grant
+>* Plan to study for exam
+*Dennis
+>* Study
+*Anna
+>* ...Study
+*Kyle
+>* you guessed it. STUDY!
+*Daven
+>* Study, study, study
 ### Friday 4.15
 
