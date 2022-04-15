@@ -71,4 +71,4 @@
 *Daven
 >* Study, study, study
 ### Friday 4.15
-
+Each member worked on studying for the certification exam
