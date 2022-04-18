@@ -1,16 +1,16 @@
 ## Monday 4.11
 * Kyle
   * studying for certification exam
-  * challenges if any
+  * challenges/trailheads if any
 * Daven
   * studying for certification exam
-  * challenges if any
+  * challenges/trailheads if any
 * Dennis
   * studying for certification exam
-  * challenges if any
+  * challenges/trailheads if any
 * Grant
   * studying for certification exam
-  * challenges if any
+  * challenges/trailheads if any
 * RIP Anna
   * left our team to join a more prosperous team
 #### Retrospective
