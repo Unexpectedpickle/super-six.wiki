@@ -24,9 +24,20 @@
 
 ## Tuesday 4.12
 * Dennis
+  * polish up challenges today
+  * trailhead completed
 * Grant
+  * up to challenge 2 completed
+  * studied for exam yesterday
+  * more challenges today
 * Kyle
+  * completed up to challenge 5
+  * complete elite challenge for today
 * Daven
+  * challenge 1 completed yesterday
+  * studied for exam yesterday
+  * work on more challenges today
+  * trailheads can also work on
 ## Wednesday 4.13
 * Dennis
 * Daven
