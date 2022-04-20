@@ -38,11 +38,24 @@
   * studied for exam yesterday
   * work on more challenges today
   * trailheads can also work on
+
 ## Wednesday 4.13
 * Dennis
+  * worked on in class challenges
+  * continue working on challenges
+  * scope out their portion of p2 work
 * Daven
+  * worked on in class challenges
+  * scope out their p2 portion of project
 * Kyle
+  * worked on in class challenges
+  * work on more challenges
+  * scope out their p2 portion of project
 * Grant
+  * worked on in class challenges
+  * worked on ERD for p2
+  * continue working on ERD
+
 ## Thursday 4.14
 * Grant
 * Dennis
