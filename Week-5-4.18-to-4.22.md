@@ -58,7 +58,27 @@
 
 ## Thursday 4.14
 * Grant
+  * worked on manifest trailhead
+  * worked on challenges
+  * today plans on doing their portion of project 2
 * Dennis
+  * worked on challenges
+  * if more challenges come out today, work on that
+  * if no challenges, work on my portion of p2
 * Kyle
+  * worked on challenges
+  * worked on mapping out flows for project 2
+  * plans on working on p2 for today
 * Daven
+  * worked on challenges
+  * reviewed lecture notes to help with challenges
+  * today plans on working on project 2
 ## Friday 4.15
+* Grant
+  * 
+* Dennis
+  *
+* Kyle
+  * 
+* Daven
+  * 
