@@ -75,10 +75,20 @@
   * today plans on working on project 2
 ## Friday 4.15
 * Grant
-  * 
+  * Worked on setting up project locally
+  * Understanding the workflow of how to pull changes from salesforce and push to github
+  * today's plan is to finish declarative portion of project 2
 * Dennis
-  *
+  * Setting up project workflow and making sure we all know how the workflow will work
+  * set up roles and profiles for project 2
+  * worked on challenges
 * Kyle
-  * 
+  * worked on challenges 1 and 2
+  * set up project 2 locally
+  * work on manifest trailhead
+  * continue working on project 2
 * Daven
-  * 
+  * planning project 2 security portion
+  * set up security for profiles for project 2
+  * continue working on project
+  * plans on working on manifest trialhead
