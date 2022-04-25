@@ -11,14 +11,21 @@
 | Project 2: | 7 (custom app) | 0  |   |   |    |
 |  Total Velocity | 70 | 63  |   |    |   |
 
-*Kyle
-*
-*Daven
-*
-*Dennis
-* 
-*Grant
-* 
+* Kyle
+  * Studied for admin exam
+  * more studying today
+  * starting flows for project 2
+* Daven
+  * studied for quizzes today
+  * pushed security changes for project 2 into main branch
+  * plan to study more on coding
+* Dennis
+  * worked on the custom app for project 2
+  * plan to work more on project 2 or challenges if jared gives us more (pls no more)
+* Grant
+  * worked on project 2 as much as he can
+    * creating checkbox and getting it to be viewable
+  * plans to work on project or study more for admin cert. 
 
 ### Tuesday 4.12
 *Dennis
