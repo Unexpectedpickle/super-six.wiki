@@ -27,7 +27,7 @@
     * creating checkbox and getting it to be viewable
   * plans to work on project or study more for admin cert. 
 
-### Tuesday 4.12
+### Tuesday 4.26
 *Dennis
 *
 *Grant
@@ -36,7 +36,7 @@
 *
 *Daven
 * 
-### Wednesday 4.13
+### Wednesday 4.27
 *Dennis
 * 
 *Daven
@@ -45,7 +45,7 @@
 * 
 *Grant
 * 
-### Thursday 4.14
+### Thursday 4.28
 *Grant
 * 
 *Dennis
@@ -55,7 +55,7 @@
 *Daven
 *
 
-### Friday 4.15
+### Friday 4.29
 *Grant
 * 
 *Dennis
