@@ -2,14 +2,14 @@
 ### Retrospective
 |   | Dennis | Kyle  |  Daven  | Grant | Team
 |---|---|---|---|---|---|
-| Challenge: Intro to Apex | 10  | 19  |   | |     |
-| Challenge: SOQL | 20 | 10  |   |   |     |
-| Challenge: SOSL | 5 |  10 |   |   |    |
-| Challenge: DML | 10 (up to chal. 2) | 0  |   |   |     |
-| Challenge: OOP | 9 (up to chal. 3) |  10 |  |  |    |
-| Challenge: Triggers | 9 (up to chal. 2) |  14 |  |  |    |
-| Project 2: | 7 (custom app) | 0  |   |   |    |
-|  Total Velocity | 70 | 63  |   |    |   |
+| Challenge: Intro to Apex | 10  | 19  |   | 10  |     |
+| Challenge: SOQL | 20 | 10  |   | 9  |     |
+| Challenge: SOSL | 5 |  10 |   | 9  |    |
+| Challenge: DML | 10 (up to chal. 2) | 0  |   | 9  |     |
+| Challenge: OOP | 9 (up to chal. 3) |  10 |  | 9 |    |
+| Challenge: Triggers | 9 (up to chal. 2) |  14 |  | 10 |    |
+| Project 2: | 7 (custom app) | 0  |   | 10  |    |
+|  Total Velocity | 70 | 63  |   | 66   |   |
 
 * Kyle
   * Studied for admin exam
