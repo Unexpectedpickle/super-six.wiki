@@ -8,7 +8,7 @@
 | Challenge: DML | 10 (up to chal. 2) | 0  |  11 | 9  |     |
 | Challenge: OOP | 9 (up to chal. 3) |  10 |14  | 9 |    |
 | Challenge: Triggers | 9 (up to chal. 2) |  14 | 18 | 10 |    |
-| Project 2: | 7 (custom app) | 0  |   | 10  |    |
+| Project 2: | 7 (custom app) | 0  |  5(security) | 10  |    |
 |  Total Velocity | 70 | 63  | 87  | 66   |   |
 
 * Kyle
