@@ -28,14 +28,24 @@
   * plans to work on project or study more for admin cert. 
 
 ### Tuesday 4.26
-*Dennis
-*
-*Grant
-* 
-*Kyle
-*
-*Daven
-* 
+* Dennis
+  * looked into issue w/ security settings for project 2
+  * more project 2 work today (probably triggers and data model)
+* Grant
+  * studied for admin cert w/ focus on force
+    * took practice admin exam
+  * studying more for admin exam
+  * try to do elite challenges or any challenges
+* Kyle
+  * studied for admin cert w/ focus on force
+    * took practice admin exam
+  * more studying for admin cert
+  * more work on project 2
+* Daven
+  * worked on resolving issues w/ security settings in project 2
+  * working on project 2
+  * work on portfolio
+
 ### Wednesday 4.27
 *Dennis
 * 
