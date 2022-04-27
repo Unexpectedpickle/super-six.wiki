@@ -47,14 +47,22 @@
   * work on portfolio
 
 ### Wednesday 4.27
-*Dennis
-* 
-*Daven
-* 
-*Kyle
-* 
-*Grant
-* 
+* Dennis
+  * finished data model and custom app for project 2
+    * going to create the pull requests for each branch today :)
+  * work more on project 2 today or challenges if jared gives any
+* Daven
+  * worked on resolving issue with security for project 2
+  * looked over and studied apex triggers
+  * work on project 2 or start challenges if any given
+* Kyle
+  * finished flow for project 2
+  * cleaned up manifest for project 2
+  * study for admin cert
+* Grant
+  * studied more for admin cert
+  * started on auto-launched flow
+  * more studying for admin cert today and finish auto-launched flow
 ### Thursday 4.28
 *Grant
 * 
