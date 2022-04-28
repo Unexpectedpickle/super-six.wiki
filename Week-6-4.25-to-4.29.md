@@ -64,21 +64,25 @@
   * started on auto-launched flow
   * more studying for admin cert today and finish auto-launched flow
 ### Thursday 4.28
-*Grant
-* 
-*Dennis
-* 
-*Kyle
-*
-*Daven
-*
+* Grant
+  * studied for admin cert
+  * more studying for admin cert and challenges/project 2 stuff
+* Dennis
+  * worked on project 2 (flows, custom app, triggers)
+  * work on project 2 (create auto launched flow)
+* Kyle
+  * studied for admin cert
+  * more studying for admin cert
+* Daven
+  * worked on elite challenges
+  * work on project 2 (triggers and reports and dashboards)
 
 ### Friday 4.29
-*Grant
-* 
-*Dennis
-* 
-*Kyle
-*
-*Daven
-*
+* Grant
+  * 
+* Dennis
+  * 
+* Kyle
+  *
+* Daven
+  *
