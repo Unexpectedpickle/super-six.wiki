@@ -79,10 +79,14 @@
 
 ### Friday 4.29
 * Grant
-  * 
+  * study for admin cert
+  * more studying for admin cert
 * Dennis
-  * 
+  * some project 2 stuff (apex triggers)
+  * work more on apex triggers
 * Kyle
-  *
+  * study for admin cert
+  * more studying for cert today
 * Daven
-  *
+  * worked on elite challenge for triggers
+  * project 2 or challenges today
