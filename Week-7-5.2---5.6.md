@@ -10,9 +10,21 @@
 
 ### Tuesday 5.3
 * Dennis
+  * did a trailhead to catch up on visualforce concepts
+  * worked on visualforce page for p2
+  * more work on visualforce page for p2 today
 * Grant
+  * took admin cert yesterday
+  * taking care of wife/kid
 * Kyle
+  * took admin cert
+  * helped daven with his technical issues for project 2
+  * planning on doing apex triggers today
 * Daven
+  * fix issue with folders for project 2
+  * added folder metadata
+  * studied for qc
+  * planning on doing more p2 work today (apex triggers)
 
 ### Wednesday 5.4
 * Dennis
