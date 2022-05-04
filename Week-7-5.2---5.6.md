@@ -28,9 +28,13 @@
 
 ### Wednesday 5.4
 * Dennis
+worked on sites tab, gonna work on VF page for project
 * Daven
+helped with the sites. Started the apex trigger gonna continue and maybe VF page
 * Kyle
+helped with the sites and gonna work on triggers
 * Grant
+worked on challenges gonna work on triggers 
 
 ### Thursday 5.5
 * Grant
