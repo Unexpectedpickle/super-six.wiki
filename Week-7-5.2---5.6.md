@@ -38,9 +38,13 @@ worked on challenges gonna work on triggers
 
 ### Thursday 5.5
 * Grant
+gonna work on project 
 * Dennis
+worked on VF page. gonna continue working on VF page 
 * Kyle
+finished trigger need to do a test class gonna try and start on VF page
 * Daven
+worked on trigger need to do a test class gonna start VF page
 
 ### Friday 5.6
 * Grant
