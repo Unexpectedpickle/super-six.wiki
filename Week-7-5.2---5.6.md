@@ -48,6 +48,9 @@ worked on trigger need to do a test class gonna start VF page
 
 ### Friday 5.6
 * Grant
+worked on trigger had issues getting code from git into the org. gonna work on finishing that
 * Dennis
 * Kyle
+worked on getting changes into github and going to work on VF page today.
 * Daven
+needs to rework trigger and the test for the trigger
