@@ -10,10 +10,13 @@
 
 ### Tuesday 5.10
 * Dennis
- 
+  * solving the dashboard deletion issue. working on auto-launch flow feature gonna test it and finish that up today
 * Grant
+  * worked on getting the tools object made gonna study for QC and looked at how to make the test class. 
 * Kyle
+  * finished up VF page still got to debug it a bit.
 * Daven
+  * finished trigger and the test class gonna fix issues with merging gonna start on VF page. 
 
 ### Wednesday 5.11
 * Dennis
