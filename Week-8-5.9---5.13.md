@@ -20,9 +20,18 @@
 
 ### Wednesday 5.11
 * Dennis
+  * auto-launch flow for p2 is in code review and modified custom app home page for p2 (also in code review now)
+  * work more on p2 platform events or peripherals
 * Daven
+  * resolving git issues (unwanted file changes) when trying to push code for apex triggers
+  * design/develop VF page for p2
 * Kyle
+  * developing VF page/controller for p2
+  * continue development of vf page/controller for p2
 * Grant
+  * working on testing apex triggers for p2
+  * studying for qc
+  * continue development for p2 features
 ### Thursday 5.12
 * Grant
 * Dennis
