@@ -34,9 +34,17 @@
   * continue development for p2 features
 ### Thursday 5.12
 * Grant
+  * debugging after pulling from p2 main
+  * work on VF page for p2 today
 * Dennis
+  * yesterday trailhead platform events
+  * work more on trailhead platform events
+  * update pull requests to include main
 * Kyle
+  * day off (traveling)
 * Daven
+  * worked/debugged on p2 VF page
+  * working more on p2 VF page today
 
 ### Friday 5.13
 * Grant
