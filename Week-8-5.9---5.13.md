@@ -48,6 +48,15 @@
 
 ### Friday 5.13
 * Grant
+  * resolving deployment issues with p2
+  * continue working on visual force page for p2
 * Dennis
+  * finished trailhead on platform events
+  * work on platform event for p2
 * Kyle
+  * helped daven with his p2 VF page and controller
+  * worked on VF page and controller
+  * plan to continue working on VF page and merging into main
 * Daven
+  * worked on VF page and controller for p2
+  * continue polishing up VF page and controller and merging into main
